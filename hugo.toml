@@ -1,7 +1,10 @@
 baseURL = 'https://naomina1201.com/'
-locale = 'ja'
 title = 'naomina1201'
 theme ='naomina1201'
-languageCode = "ja"
 defaultContentLanguage = "ja"
 timeZone = "Asia/Tokyo"
+
+[languages.ja]
+  locale = "ja-JP"
+  label = "日本語"
+  weight = 1
