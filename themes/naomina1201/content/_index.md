@@ -12,7 +12,7 @@ draft = false
 
 ココらへんです。
 
-- [note-ノート-](https://note.com/naomina1201_note)
+- [note-ノート-](https://note.com/naomina1201)
 - [X-エックス-](https://x.com/naomina1201)
 
 
