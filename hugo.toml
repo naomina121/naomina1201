@@ -3,6 +3,7 @@ title = 'naomina1201'
 theme ='naomina1201'
 defaultContentLanguage = "ja"
 timeZone = "Asia/Tokyo"
+Language.Locale = "ja"
 
 [languages.ja]
   locale = "ja-JP"
