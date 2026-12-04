@@ -1,6 +1,13 @@
 baseURL = 'https://naomina1201.com/'
-locale = 'ja'
-title = 'My New Hugo Project'
+title = 'naomina1201'
+theme ='naomina1201'
+defaultContentLanguage = "ja"
+timeZone = "Asia/Tokyo"
+
+[languages.ja]
+  locale = "ja-JP"
+  label = "日本語"
+  weight = 1
 
 [menus]
   [[menus.main]]

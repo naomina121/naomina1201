@@ -5,9 +5,8 @@ env:
   GO_VERSION: 1.27.4
   HUGO_VERSION: 0.171.0
   NODE_VERSION: 24.22.3
-
-  # Set the build time zone
-   TZ: Asia/Tokyo
+  TZ: Asia/Tokyo
+  
 on:
   push:
     branches:
