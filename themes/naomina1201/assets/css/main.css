@@ -29,6 +29,10 @@ body{
   padding:20px;
 }
 
+a {
+  color: #00e;
+  text-decoration: none;
+}
 @media (prefers-color-scheme: dark) {
   body {
     background-color: #121212;
@@ -38,9 +42,4 @@ body{
     color:#efed81;
   }
 
-}
-
-a {
-  color: #00e;
-  text-decoration: none;
 }

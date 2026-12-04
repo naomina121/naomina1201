@@ -40,6 +40,10 @@ body {
   max-width: 768px;
   padding: 20px;
 }
+a {
+  color: #00e;
+  text-decoration: none;
+}
 @media (prefers-color-scheme: dark) {
   body {
     background-color: #121212;
@@ -48,9 +52,5 @@ body {
   a {
     color: #efed81;
   }
-}
-a {
-  color: #00e;
-  text-decoration: none;
 }
 /*# sourceMappingURL=main.css.map */
