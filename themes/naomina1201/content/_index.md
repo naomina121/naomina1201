@@ -69,6 +69,9 @@ draft = false
 
 きっと、答えます！
 
+[マシュマロ | 匿名の質問OK！](https://marshmallow-qa.com/vm5ipgk4hwj75mj?t=kmSnY6&utm_medium=url_text&utm_source=promotion)
+
+マシュマロの質問でいいしつもんは、ここに載せてきます！（例：ナオさんって、あのナオさんですか？）
 
 
 
