@@ -8,5 +8,9 @@ hugo.exe
 hugo.darwin
 hugo.linux
 
+/public/
+/resources/_gen/
+.hugo_build.lock
+
 # Temporary lock file while building
 /.hugo_build.lock
